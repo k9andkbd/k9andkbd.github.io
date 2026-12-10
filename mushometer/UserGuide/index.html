@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="How to use Mushometer 2: record runs with GPS, keep track of your dogs, teams and trails, and share your runs.">
+<title>Mushometer 2 User Guide</title>
+<link rel="icon" href="images/app-icon.png">
+<link rel="apple-touch-icon" href="images/app-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="toc" id="toc">
+  <div class="brand">
+    <a href="#top"><img src="images/app-icon.png" alt=""></a>
+    <strong>Mushometer 2<span>User Guide</span></strong>
+    <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="contents">Contents</button>
+  </div>
+  <div class="contents" id="contents">
+    <h2>Getting Started</h2>
+    <ol>
+      <li><a href="#welcome">Welcome</a></li>
+      <li><a href="#home">The Home Screen</a></li>
+      <li><a href="#classic">Moving from Mushometer Classic</a></li>
+    </ol>
+    <h2>Runs</h2>
+    <ol>
+      <li><a href="#recording">Recording a Run</a></li>
+      <li><a href="#runs-list">The Runs List</a></li>
+      <li><a href="#run">Looking at a Run</a></li>
+      <li><a href="#editing">Editing a Run</a></li>
+      <li><a href="#manual">Entering a Run by Hand</a></li>
+      <li><a href="#sharing">Sharing and Exporting</a></li>
+      <li><a href="#importing">Importing GPX Files</a></li>
+    </ol>
+    <h2>Your Kennel</h2>
+    <ol>
+      <li><a href="#dogs">Dogs</a></li>
+      <li><a href="#mileage">Mileage</a></li>
+      <li><a href="#teams">Teams</a></li>
+      <li><a href="#trails">Trails</a></li>
+      <li><a href="#seasons">Seasons</a></li>
+    </ol>
+    <h2>More</h2>
+    <ol>
+      <li><a href="#race-calculator">Race Calculator</a></li>
+      <li><a href="#watch">Apple Watch</a></li>
+      <li><a href="#shortcuts">Siri and Shortcuts</a></li>
+      <li><a href="#ipad">iPad</a></li>
+      <li><a href="#settings">Settings</a></li>
+      <li><a href="#icloud">iCloud Sync</a></li>
+      <li><a href="#backup">Backup and Restore</a></li>
+      <li><a href="#gps">About GPS and Speed</a></li>
+      <li><a href="#faq">Questions and Answers</a></li>
+      <li><a href="#support">Support</a></li>
+    </ol>
+  </div>
+</nav>
+
+<main id="top">
+
+<header class="hero">
+  <img src="images/app-icon.png" alt="Mushometer app icon">
+  <div>
+    <h1>Mushometer 2 User Guide</h1>
+    <p>Record your runs, keep track of your dogs, and see how far every dog has gone this season.</p>
+  </div>
+</header>
+
+<!-- ============================================================ -->
+<section class="chapter" id="welcome">
+  <h2 class="chapter-title"><span class="num">1</span>Welcome</h2>
+  <p class="lead">Mushometer is a GPS run tracker made for mushers. It records your runs on the trail, and keeps a record of which dogs ran, on which trail, and with what equipment.</p>
+  <p>With Mushometer you can:</p>
+  <ul>
+    <li><strong>Record runs</strong> with your iPhone or Apple Watch. You get time, distance, speed, pace and climb, and a map coloured by speed.</li>
+    <li><strong>Keep your kennel</strong>: each dog's photo, date of birth and notes, and teams with every dog in its spot from lead to wheel.</li>
+    <li><strong>Watch each dog's workload</strong>, with distance over the last 7 and 30 days, the season and all time.</li>
+    <li><strong>Group runs by trail and equipment</strong>, and filter your runs to compare.</li>
+    <li><strong>Share runs</strong> as a PDF report, an email or a GPX file for other apps.</li>
+    <li><strong>Work out qualifying times</strong> for races with the Race Calculator.</li>
+    <li><strong>Keep everything safe</strong> with iCloud sync across your devices, and backup files.</li>
+    <li><strong>Record hands-free</strong>: start, pause and finish runs with Siri, from Control Center or with the Action button, and build your own shortcuts.</li>
+  </ul>
+  <h3>What you need</h3>
+  <ul>
+    <li>An iPhone with iOS 17 or later to record runs. The Start Run button for Control Center, the Lock Screen and the Action button needs iOS 18 or later.</li>
+    <li>An iPad with iPadOS 17 or later works too, for looking at runs and managing your kennel. iPad doesn't record runs.</li>
+    <li>An Apple Watch with watchOS 10 or later is optional. It records runs with its own GPS and sends them to your iPhone.</li>
+  </ul>
+  <h3>Allowing location access</h3>
+  <p>The first time you open Mushometer, it asks to use your location. Choose <span class="ui">Allow While Using App</span>. Mushometer uses your location to record runs, and for the weather on the home screen. Recording carries on when the screen is off or you switch to another app.</p>
+  <p>If you choose <span class="ui">Don't Allow</span>, you can still use everything except recording. A <span class="ui">Location Access Off</span> row appears at the top of the home screen; tap it to see how to turn location on in the Settings app.</p>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="home">
+  <h2 class="chapter-title"><span class="num">2</span>The Home Screen</h2>
+  <div class="split">
+    <div>
+      <p>Everything in Mushometer starts from the home screen.</p>
+      <ul>
+        <li><strong>+</strong> (top left) opens the recorder to start a new run.</li>
+        <li><strong>Settings</strong> (the gear, top right) has units, the season start date, colours, iCloud, backups and GPS options.</li>
+        <li><strong>Runs</strong> lists your runs, with how many you've done and how far you've gone this season.</li>
+        <li><strong>Dogs</strong> is your kennel.</li>
+        <li><strong>Teams</strong> are your dogs in harness, pair by pair. Add dogs first, then build teams.</li>
+        <li><strong>Trails</strong> are the trails you run, each with its distance.</li>
+        <li><strong>Race Calculator</strong> works out qualifying times from the top three finishers.</li>
+        <li><strong>About</strong> has links to this guide and support.</li>
+      </ul>
+      <div class="tip"><strong>Tip</strong><p>A good way to start: add your dogs, build a team, add the trails you use, then record your first run.</p></div>
+    </div>
+    <figure>
+      <img src="images/home.png" alt="The home screen, with Runs, Dogs, Teams, Trails, Race Calculator and About" loading="lazy">
+      <figcaption>The home screen</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="classic">
+  <h2 class="chapter-title"><span class="num">3</span>Moving from Mushometer Classic</h2>
+  <p>Used the original Mushometer app, now called Mushometer Classic? You can bring all your runs, dogs, teams and trails over to Mushometer 2 in one go. Mushometer Classic isn't changed, so your data is still there if you need it.</p>
+  <p>If Mushometer Classic (version 7.2 or later) is on your iPhone, Mushometer 2 offers to help the first time you open it. Tap <span class="ui">Open Mushometer Classic</span> to go straight there.</p>
+  <h3>Step 1: Export from Mushometer Classic</h3>
+  <ol class="steps">
+    <li>Open Mushometer Classic and tap <span class="ui">Export/Import</span> on the main menu.</li>
+    <li>Under <span class="ui">Select Items to Export</span>, turn on <span class="ui">Everything</span>.</li>
+    <li>Tap <span class="ui">Export</span>.</li>
+    <li>In the share sheet, tap <span class="ui">Save to Files</span> and choose a place you'll find again, such as iCloud Drive. If Mushometer 2 is on another iPhone or iPad, you can AirDrop the file to it instead.</li>
+  </ol>
+  <p>The file is named with the date and time, such as <code>Mushometer Export 2026-12-07 14.15.04.mushometer</code>.</p>
+  <h3>Step 2: Import into Mushometer 2</h3>
+  <ol class="steps">
+    <li>In Mushometer 2, open Settings and, under <span class="ui">Mushometer Classic</span>, tap <strong>Import from Mushometer Classic</strong>.</li>
+    <li>Choose the export file.</li>
+    <li>Mushometer tells you how many runs, dogs, teams and trails are in it. Tap <span class="ui">Import</span>.</li>
+  </ol>
+  <p>Or just tap the export file in the Files app, or open it from AirDrop, and Mushometer 2 asks the same question.</p>
+  <h3>What comes across</h3>
+  <ul>
+    <li><strong>Runs</strong> with a GPS track come in as recorded runs, with their speed map and charts. Runs without a track come in as runs entered by hand. Each run keeps its team, trail, equipment and notes.</li>
+    <li><strong>Dogs</strong> keep their name, date of birth and notes. A registered name is added to the dog's notes.</li>
+    <li><strong>Teams</strong> keep their pairs, lead first. A one-off line-up made for a single run is kept with that run instead of becoming a team.</li>
+    <li><strong>Trails</strong> keep their name and distance.</li>
+  </ul>
+  <div class="note"><strong>Not brought over</strong><p>Mushometer Classic doesn't include dog photos in its exports, so add them again in Mushometer 2. Dogs' sex and awards, map markers and archived status aren't kept either. Runs with no date, or with no track, distance or time, are left out.</p></div>
+  <div class="tip"><strong>Safe to do more than once</strong><p>Importing only adds what isn't in Mushometer 2 already. Dogs, teams and trails are matched by name, nothing is replaced or deleted, and importing the same file twice doesn't add anything twice. With iCloud Sync on, import on one device only: the rest syncs to your other devices.</p></div>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="recording">
+  <h2 class="chapter-title"><span class="num">4</span>Recording a Run</h2>
+
+  <h3>Starting</h3>
+  <div class="split">
+    <div>
+      <ol class="steps">
+        <li>On the home screen, tap <strong>+</strong>.</li>
+        <li>Wait for the GPS. The badge at the top left of the map shows how accurate your position is, such as <span class="ui">±5 m</span>; until there's a fix it says <span class="ui">Searching for GPS…</span> Outdoors with a clear view of the sky this takes a few seconds.</li>
+        <li>Tap <span class="ui">Start</span>.</li>
+      </ol>
+      <p>To leave without recording, tap <strong>×</strong> at the top of the map.</p>
+      <div class="tip"><strong>Faster ways to start</strong>
+        <p>Turn on <span class="ui">Start Recording Automatically</span> in Settings, and recording starts as soon as you tap +.</p>
+        <p>Or add the <span class="ui">Start Run</span> widget to your Home Screen, or touch and hold the Mushometer 2 icon and choose <span class="ui">Start Run</span>. Both open the recorder and start recording straight away. You can also start a run from Siri, Control Center or the Action button: see <a href="#shortcuts">Siri and Shortcuts</a>.</p>
+      </div>
+    </div>
+    <figure>
+      <img src="images/record-ready.png" alt="The recorder before starting, with the map and the Start button" loading="lazy">
+      <figcaption>Ready to start</figcaption>
+    </figure>
+  </div>
+
+  <h3>While you're recording</h3>
+  <div class="split left">
+    <figure>
+      <img src="images/record-running.png" alt="The recorder during a run, showing time, distance, speed, pace, average and top speed, moving time and ascent" loading="lazy">
+      <figcaption>Recording a run</figcaption>
+    </figure>
+    <div>
+      <p>The map follows you and draws your track. Under it, in big numbers:</p>
+      <ul>
+        <li><strong>Time</strong> since you started, including stops.</li>
+        <li><strong>Distance</strong> so far.</li>
+        <li><strong>Speed</strong> right now, and <strong>Pace</strong> (time per kilometre or mile).</li>
+        <li><strong>Avg Speed</strong> and <strong>Top</strong> speed for the run so far.</li>
+        <li><strong>Moving</strong> time: the time you were actually moving, without stops.</li>
+        <li><strong>Ascent</strong>: how much you've climbed.</li>
+      </ul>
+      <p>You can lock your iPhone and put it in a pocket or sled bag: recording carries on. While you record, the time and distance also show on the Lock Screen and in the Dynamic Island.</p>
+      <p>By default the screen stays on while recording, so the numbers are always there when you look. To save battery, turn off <span class="ui">Keep Screen On While Recording</span> in Settings.</p>
+    </div>
+  </div>
+
+  <h3>Bigger map, or no map</h3>
+  <div class="gallery">
+    <figure>
+      <img src="images/record-map-expanded.png" alt="The recorder with the map expanded" loading="lazy">
+      <figcaption>Map expanded: the main numbers stay underneath</figcaption>
+    </figure>
+    <figure>
+      <img src="images/record-map-hidden.png" alt="The recorder with the map hidden" loading="lazy">
+      <figcaption>Map hidden: just the numbers</figcaption>
+    </figure>
+  </div>
+  <p>The buttons on the map change its size. <strong>Expand</strong> makes the map fill most of the screen, with time, distance, speed, pace and top speed below it. <strong>Hide Map</strong> (the eye) removes it altogether for the biggest numbers; tap <span class="ui">Show Map</span> to bring it back. The location button re-centres the map on you. Mushometer remembers your choice for next time.</p>
+
+  <h3>Pausing</h3>
+  <div class="split">
+    <div>
+      <p>Tap <strong>Pause</strong> (the small orange button) to stop recording for a while, for example while you drive to another trailhead. The screen shows <span class="ui">Paused</span> and the time dims. Tap <strong>Resume</strong> (▶) to carry on.</p>
+      <p>Paused time isn't counted, and the track has a gap where you paused, so the drive doesn't count toward distance or speed.</p>
+      <p>You don't need to pause for short stops on the trail. Mushometer counts any time you're stopped as <strong>rest</strong>, and shows it separately from your moving time.</p>
+    </div>
+    <figure>
+      <img src="images/record-paused.png" alt="The recorder paused" loading="lazy">
+      <figcaption>Paused</figcaption>
+    </figure>
+  </div>
+
+  <h3>Finishing</h3>
+  <div class="split left">
+    <figure>
+      <img src="images/record-hold-to-finish.png" alt="The Finish button showing Hold to Finish" loading="lazy">
+      <figcaption>Let go too early and it reminds you to hold</figcaption>
+    </figure>
+    <div>
+      <p>To end the run, <strong>touch and hold Finish for 3 seconds</strong>. A red bar fills the button while you hold; keep holding until it's full. This stops a bump from a mitt or a sled bag from ending your run by accident.</p>
+      <p>The run is saved and opens straight away, ready for you to add the team, trail and notes (see <a href="#run">Looking at a Run</a>).</p>
+      <div class="note"><strong>If something goes wrong</strong><p>Each GPS point is saved as soon as it's recorded. If your iPhone runs out of battery or Mushometer is closed in the middle of a run, the run is saved up to that point and appears in Runs the next time you open Mushometer.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="runs-list">
+  <h2 class="chapter-title"><span class="num">5</span>The Runs List</h2>
+  <div class="split">
+    <div>
+      <p>Tap <strong>Runs</strong> on the home screen to see your runs, newest first. Each run shows its date, distance, average speed, and its trail, team and equipment if it has them.</p>
+      <p>The top of the list shows the season (see <a href="#seasons">Seasons</a>) and its totals: how many runs, how far and how long.</p>
+      <p>The buttons at the top:</p>
+      <ul>
+        <li><strong>Filter</strong> shows only some runs (below).</li>
+        <li><strong>Add Run</strong> (the pencil) enters a run by hand: see <a href="#manual">Entering a Run by Hand</a>.</li>
+        <li><strong>Import GPX</strong> brings in runs from other apps: see <a href="#importing">Importing GPX Files</a>.</li>
+      </ul>
+      <p>Tap a run to open it. To delete a run, swipe left on it and tap <span class="ui">Delete</span>, or open it and choose <span class="ui">Delete Run</span> from its ••• menu. Mushometer asks first, because a deleted recording can't be brought back.</p>
+    </div>
+    <figure>
+      <img src="images/runs-list.png" alt="The Runs list, with the season's totals at the top" loading="lazy">
+      <figcaption>Runs, with the season's totals</figcaption>
+    </figure>
+  </div>
+
+  <h3>Filtering runs</h3>
+  <div class="split left">
+    <figure>
+      <img src="images/runs-filter-menu.png" alt="The Filter menu with Equipment, Team and Trail" loading="lazy">
+      <figcaption>The Filter menu</figcaption>
+    </figure>
+    <div>
+      <p>Tap <strong>Filter</strong> to show only the runs with a certain:</p>
+      <ul>
+        <li><strong>Equipment</strong>, such as Sled or Cart,</li>
+        <li><strong>Team</strong>, or</li>
+        <li><strong>Trail</strong>.</li>
+      </ul>
+      <p>You can use more than one: pick Race Team and Sled to see only the Race Team's sled runs. The totals at the top count only the runs shown, so it's an easy way to see, say, how far the puppy team has gone on the cart this season.</p>
+      <p>The filters in use are listed under the totals, and the Filter button is filled in while any are on. To show everything again, tap <span class="ui">Filter</span> › <span class="ui">Clear Filters</span>. Filters aren't saved: they're cleared when you leave the Runs list.</p>
+    </div>
+  </div>
+  <figure>
+    <img src="images/runs-filtered.png" alt="The Runs list filtered to one team" loading="lazy">
+    <figcaption>Runs filtered to the Race Team: the totals follow the filter</figcaption>
+  </figure>
+
+  <h3>Deleting a run</h3>
+  <div class="split">
+    <div>
+      <p>Swipe left on a run and tap <span class="ui">Delete</span>, or open the run and choose <span class="ui">Delete Run</span> from its ••• menu. Mushometer asks first: a deleted run, and its GPX file, can't be brought back. Tap <span class="ui">Delete</span> to go ahead, or tap anywhere else to keep the run.</p>
+      <p>If you might want the run again, make a <a href="#backup">backup</a> first, or keep a copy of its GPX file with <a href="#sharing">Export GPX</a>.</p>
+    </div>
+    <figure>
+      <img src="images/runs-delete-question.png" alt="Mushometer asking Delete this run? before deleting" loading="lazy">
+      <figcaption>Deleting asks first</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="run">
+  <h2 class="chapter-title"><span class="num">6</span>Looking at a Run</h2>
+  <div class="split">
+    <div>
+      <p>A run's page starts with its name, date and start and finish times, then a map of the track.</p>
+      <h3>The speed map</h3>
+      <p>The track is coloured by speed, from <strong>red</strong> where you were slowest, through orange, yellow and green, to <strong>blue</strong> where you were fastest <span class="speed-scale" aria-hidden="true"></span>. The scale at the top of the map runs from 0 to the run's top speed. A green dot marks the start and a chequered flag the finish.</p>
+      <p>Switch between <span class="ui">Standard</span>, <span class="ui">Satellite</span> and <span class="ui">Hybrid</span> maps with the map button at the top left. Tap the <strong>full-screen</strong> button (bottom right of the map) for a big map you can pan and zoom.</p>
+    </div>
+    <figure>
+      <img src="images/run-detail-1.png" alt="A run's page with its speed-coloured map" loading="lazy">
+      <figcaption>The top of a run</figcaption>
+    </figure>
+  </div>
+
+  <div class="split left">
+    <figure>
+      <img src="images/run-full-map.png" alt="A run's map full screen" loading="lazy">
+      <figcaption>The full-screen map</figcaption>
+    </figure>
+    <div>
+      <h3>Team, trail, equipment and notes</h3>
+      <p>Under the map are the run's <strong>team</strong>, <strong>trail</strong> and <strong>equipment</strong>. Tap the team or trail to go to its page. If the run doesn't have one yet, there's a button instead: <span class="ui">Assign a Team</span>, <span class="ui">Choose a Trail</span> or <span class="ui">Set Equipment</span>.</p>
+      <p>Then your <strong>notes</strong> about the run: trail conditions, weather, how the dogs did. Tap <span class="ui">Add Notes</span> to write some.</p>
+      <p>Putting the team on a run is what adds the run to each dog's mileage, so it's worth doing after every run.</p>
+    </div>
+  </div>
+
+  <h3>Details</h3>
+  <div class="split">
+    <div>
+      <div class="table-wrap">
+      <table>
+        <tr><th>Number</th><th>What it means</th></tr>
+        <tr><td>Distance</td><td>How far you went.</td></tr>
+        <tr><td>Time</td><td>From start to finish, including stops (but not pauses).</td></tr>
+        <tr><td>Moving</td><td>The time you were moving.</td></tr>
+        <tr><td>Rest</td><td>The time you were stopped, for example untangling lines or a snack stop.</td></tr>
+        <tr><td>Avg Speed</td><td>Distance divided by time, stops included.</td></tr>
+        <tr><td>Top Speed</td><td>The fastest you went.</td></tr>
+        <tr><td>Avg Pace</td><td>Average time per kilometre or mile, stops included.</td></tr>
+        <tr><td>Ascent / Descent</td><td>How much you climbed and dropped over the run.</td></tr>
+      </table>
+      </div>
+    </div>
+    <figure>
+      <img src="images/run-detail-2.png" alt="A run's team, trail, equipment, notes and details" loading="lazy">
+      <figcaption>Team, trail, equipment, notes and details</figcaption>
+    </figure>
+  </div>
+
+  <h3>Speed and elevation charts</h3>
+  <div class="split left">
+    <figure>
+      <img src="images/run-detail-3.png" alt="The speed and elevation charts" loading="lazy">
+      <figcaption>Speed and elevation along the run</figcaption>
+    </figure>
+    <div>
+      <p>The <strong>speed</strong> chart shows your speed over the distance of the run, in the same colours as the map, with a dashed line at your average speed. Dips are where the team slowed: hills, deep snow, a tangle.</p>
+      <p>The <strong>elevation</strong> chart shows the climbs and descents along the trail, with the total ascent, descent and highest point.</p>
+      <p>At the very bottom is the name of the run's GPX file.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="editing">
+  <h2 class="chapter-title"><span class="num">7</span>Editing a Run</h2>
+  <div class="split">
+    <div>
+      <p>Open a run and tap <strong>Edit</strong> (top right). You can change:</p>
+      <ul>
+        <li><strong>Team</strong>: the team that ran. The run is added to each of the team's dogs as it is now, so if you change the team's line-up later, earlier runs keep the dogs that actually ran.</li>
+        <li><strong>Equipment</strong>: Sled, Cart, ATV, Scooter, Canicross, Backpacking or Other. New runs start with the equipment you picked last, so you only need to change it when you switch.</li>
+        <li><strong>Notes</strong>.</li>
+        <li><strong>Trail</strong>: pick one of your trails, or tap <span class="ui">New Trail…</span> to add one on the spot. A recorded run keeps its GPS distance.</li>
+        <li><strong>Times</strong>: if you started recording late or stopped early, move the start earlier or the end later. The extra time counts as rest. <span class="ui">Use GPS Times</span> puts them back.</li>
+      </ul>
+      <p>Tap <strong>Save</strong> to keep your changes, or <strong>Cancel</strong> to leave the run as it was.</p>
+    </div>
+    <figure>
+      <img src="images/run-edit-1.png" alt="The Edit Run screen with Team, Equipment, Notes and Trail" loading="lazy">
+      <figcaption>Edit Run</figcaption>
+    </figure>
+  </div>
+
+  <div class="split left">
+    <figure>
+      <img src="images/discard-changes.png" alt="Discard Changes, shown after tapping Cancel with unsaved changes" loading="lazy">
+      <figcaption>Cancel asks before throwing changes away</figcaption>
+    </figure>
+    <div>
+      <h3>Changes are never lost by accident</h3>
+      <p>On every edit screen (runs, dogs, teams and trails), if you've changed something and tap <strong>Cancel</strong>, Mushometer asks first: tap <span class="ui">Discard Changes</span> to throw them away, or tap anywhere else to carry on editing.</p>
+      <p>While there are unsaved changes, the screen can't be swiped down to close it, so a slip of the thumb doesn't lose your work. Use Save or Cancel.</p>
+    </div>
+  </div>
+
+  <h3>Trimming the track</h3>
+  <div class="split left">
+    <figure>
+      <img src="images/run-edit-trim.png" alt="Trimming the start of a run, with the cut part grey on the map" loading="lazy">
+      <figcaption>Trimming: the grey part of the track is cut</figcaption>
+    </figure>
+    <div>
+      <p>Forgot to start recording until after hooking up, or left it running while you unharnessed? Trim the extra off.</p>
+      <p>In <span class="ui">Trim GPS Track</span>, drag the <strong>Trim Start</strong> slider to the right to cut points from the start, and <strong>Trim End</strong> to the left to cut them from the end. The map shows what's kept in colour and what's cut in grey. Beside each slider is how much distance and time it cuts, and <span class="ui">Distance Kept</span> shows what's left. Distance, time and speeds are worked out again from what's kept.</p>
+      <h3>Undoing edits</h3>
+      <p>The first time you change a run's times or trim it, Mushometer keeps the original recording. To go back to it, tap <span class="ui">Restore Original Recording</span> at the bottom of the edit screen. This undoes every time change and trim, but keeps the team, trail, equipment and notes.</p>
+    </div>
+  </div>
+
+  <h3>Duplicating a run</h3>
+  <p>To keep the original and make a trimmed copy (or one with a different team), open the run, tap <strong>•••</strong> › <span class="ui">Duplicate</span>. The edit screen opens on a copy; make your changes and tap <span class="ui">Save</span>, and the copy is added as a new run. <span class="ui">Cancel</span> doesn't make a copy.</p>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="manual">
+  <h2 class="chapter-title"><span class="num">8</span>Entering a Run by Hand</h2>
+  <div class="split">
+    <div>
+      <p>For a run you didn't record (you forgot your phone, or it's from your paper log), enter it by hand.</p>
+      <ol class="steps">
+        <li>In <strong>Runs</strong>, tap the pencil (<span class="ui">Add Run</span>).</li>
+        <li>Set the <strong>Start</strong> and <strong>End</strong> date and time. Changing the start keeps the run's length the same.</li>
+        <li>Pick the <strong>Trail</strong>, and the trail's distance is filled in for you. Or type the <strong>Distance</strong> yourself.</li>
+        <li>Pick the <strong>Team</strong> and <strong>Equipment</strong>, and add any <strong>Notes</strong>.</li>
+        <li>Tap <strong>Save</strong>.</li>
+      </ol>
+      <p>The time and average speed are shown under the fields as you go.</p>
+      <p>Runs entered by hand count toward your dogs' and teams' mileage and the season totals just like recorded runs. They don't have a map, speed chart or elevation. In the Runs list they're marked <span class="ui">Entered by hand</span>.</p>
+    </div>
+    <figure>
+      <img src="images/manual-run.png" alt="The Add Run screen" loading="lazy">
+      <figcaption>Add Run</figcaption>
+    </figure>
+  </div>
+  <div class="gallery">
+    <figure>
+      <img src="images/manual-run-trail-picker.png" alt="Picking a trail for a run" loading="lazy">
+      <figcaption>Picking a trail</figcaption>
+    </figure>
+    <figure>
+      <img src="images/manual-run-with-trail.png" alt="The Add Run screen with the trail's distance filled in" loading="lazy">
+      <figcaption>The trail's distance is filled in</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="sharing">
+  <h2 class="chapter-title"><span class="num">9</span>Sharing and Exporting</h2>
+  <div class="split">
+    <div>
+      <p>Open a run and tap <strong>•••</strong> (top right):</p>
+      <ul>
+        <li><strong>Duplicate</strong> makes an edited copy (see <a href="#editing">Editing a Run</a>).</li>
+        <li><strong>Email Run</strong> opens a new email with the run written out (name, date, times, stats, team and dogs, notes) and its GPX file attached. You need an email account set up in the Mail app; without one, Email Run is dimmed.</li>
+        <li><strong>Export GPX</strong> sends the run's GPX file anywhere: AirDrop, Messages, Files, or apps such as Strava and Garmin Connect that import GPX.</li>
+        <li><strong>Export PDF</strong> makes a one-page report.</li>
+      </ul>
+      <h3>The PDF report</h3>
+      <p>The report has the run's details, the speed map, all the stats, your notes, the team drawn as a gangline from lead to wheel, and the speed and elevation charts. It opens in a preview, where you can mark it up, then tap the share button to print it, save it to Files or send it. It's sized for Letter or A4 paper, depending on your region.</p>
+    </div>
+    <figure>
+      <img src="images/run-more-menu.png" alt="A run's ••• menu with Duplicate, Email Run, Export GPX, Export PDF and Delete Run" loading="lazy">
+      <figcaption>The ••• menu</figcaption>
+    </figure>
+  </div>
+  <figure>
+    <img src="images/pdf-report.png" alt="A PDF report of a run" loading="lazy" style="max-width:420px;border-radius:12px">
+    <figcaption>A PDF report</figcaption>
+  </figure>
+  <h3>Runs in the Files app</h3>
+  <p>Every run is also kept as a GPX file in the Files app, under <span class="ui">On My iPhone</span> › <span class="ui">Mushometer 2</span>. Open Settings › <span class="ui">Show in Files</span> to go there. These are copies for opening in other apps: changing or deleting a file there doesn't change the run. Edit and delete runs in Mushometer.</p>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="importing">
+  <h2 class="chapter-title"><span class="num">10</span>Importing GPX Files</h2>
+  <p>Have runs from another GPS app, a GPS unit or a friend? Mushometer can bring in any GPX file.</p>
+  <ul>
+    <li>In <strong>Runs</strong>, tap <strong>Import GPX</strong> and choose one or more files.</li>
+    <li>Or, in another app (Files, Mail, Messages, AirDrop), tap the GPX file and choose Mushometer from the share sheet.</li>
+  </ul>
+  <p>Imported runs work like recorded ones: add a team, trail and notes, trim them, and export them.</p>
+  <p>You can also drop GPX files into the Mushometer 2 folder in the Files app, and they're added as new runs.</p>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="dogs">
+  <h2 class="chapter-title"><span class="num">11</span>Dogs</h2>
+  <div class="split">
+    <div>
+      <p>Tap <strong>Dogs</strong> on the home screen to see your kennel. Each dog shows its age, and its distance and number of runs this season. The top of the list says how many of your dogs have run this season.</p>
+      <h3>Adding a dog</h3>
+      <ol class="steps">
+        <li>Tap <strong>+</strong>.</li>
+        <li>Enter the dog's <strong>name</strong> and <strong>date of birth</strong>.</li>
+        <li>Tap the photo to choose one from your library.</li>
+        <li>Add <strong>notes</strong> if you like: temperament, harness size, diet.</li>
+        <li>Tap <strong>Save</strong>.</li>
+      </ol>
+      <p>To change a dog, open it and tap <strong>Edit</strong>. To delete one, swipe left on it in the list, or tap <span class="ui">Delete Dog</span> at the bottom of Edit. A deleted dog's spot on its teams is left empty.</p>
+      <p>You can find your dogs from iPhone search too: swipe down on the Home Screen and type a dog's name.</p>
+    </div>
+    <figure>
+      <img src="images/dogs-list.png" alt="The Dogs list" loading="lazy">
+      <figcaption>Your kennel</figcaption>
+    </figure>
+  </div>
+  <h3>A dog's page</h3>
+  <div class="gallery">
+    <figure>
+      <img src="images/dog-detail-1.png" alt="A dog's page with photo and mileage chart" loading="lazy">
+      <figcaption>Mileage for the last 7 and 30 days, and the last 12 weeks</figcaption>
+    </figure>
+    <figure>
+      <img src="images/dog-detail-2.png" alt="A dog's season and all-time totals and runs" loading="lazy">
+      <figcaption>Season and all-time totals, notes and runs</figcaption>
+    </figure>
+    <figure>
+      <img src="images/dog-edit-delete.png" alt="The bottom of Edit Dog, with Delete Dog" loading="lazy">
+      <figcaption>Delete Dog, at the bottom of Edit</figcaption>
+    </figure>
+    <figure>
+      <img src="images/dog-edit.png" alt="Editing a dog" loading="lazy">
+      <figcaption>Editing a dog</figcaption>
+    </figure>
+  </div>
+  <p>A dog's page shows:</p>
+  <ul>
+    <li><strong>Mileage</strong>: distance over the last 7 days and last 30 days, and a chart of each of the last 12 weeks with the weekly average. Handy for building up mileage gradually before a race, and spotting a dog that's done more than the others.</li>
+    <li>Distance, time and runs for the <strong>season</strong> and for <strong>all time</strong>.</li>
+    <li>The dog's <strong>notes</strong>.</li>
+    <li>The <strong>runs</strong> the dog was on this season. Tap one to open it.</li>
+  </ul>
+  <div class="note"><strong>How a dog gets mileage</strong><p>A run counts for a dog when the dog was on the team assigned to that run. Assign a team to each run (Edit on the run, or <span class="ui">Assign a Team</span>), and every dog in the line-up gets the distance.</p></div>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="mileage">
+  <h2 class="chapter-title"><span class="num">12</span>Mileage</h2>
+  <div class="split">
+    <div>
+      <p>To compare the whole kennel, open <strong>Dogs</strong> and tap the <strong>Mileage</strong> chart button at the top.</p>
+      <p>Every dog is ranked by distance, with a bar for each, so you can see at a glance who's doing the most work and who needs more miles. Pick the period at the top: <span class="ui">7 Days</span>, <span class="ui">30 Days</span>, <span class="ui">Season</span> or <span class="ui">All Time</span>.</p>
+      <p>Tap a dog to go to its page.</p>
+    </div>
+    <figure>
+      <img src="images/mileage.png" alt="Mileage, with every dog ranked by distance" loading="lazy">
+      <figcaption>Mileage for the kennel</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="teams">
+  <h2 class="chapter-title"><span class="num">13</span>Teams</h2>
+  <div class="split">
+    <div>
+      <p>A team is a line-up of your dogs in pairs, from the lead pair at the front to the wheel pair by the sled. Build a team for each line-up you run, such as a race team, a training team and a puppy team. Add your dogs before building teams.</p>
+      <h3>Building a team</h3>
+      <ol class="steps">
+        <li>Tap <strong>Teams</strong> on the home screen, then <strong>+</strong>.</li>
+        <li>Give the team a <strong>name</strong>.</li>
+        <li>Tap each spot and pick a dog. Each dog can only be in one spot on a team. Choose <span class="ui">Leave Empty</span> to leave a spot open, for a single lead dog for example.</li>
+        <li>Tap <strong>+</strong> beside a pair to add a pair below it, or <strong>−</strong> to remove a pair. A team can have up to 10 pairs (20 dogs). To move a pair, touch and hold it, then choose <span class="ui">Move Up</span> or <span class="ui">Move Down</span>.</li>
+        <li>Tap <strong>Save</strong>.</li>
+      </ol>
+      <p>To delete a team, swipe left on it in the list, or tap <span class="ui">Delete Team</span> at the bottom of Edit. Its runs are kept, and still count for the dogs that ran.</p>
+    </div>
+    <figure>
+      <img src="images/team-edit.png" alt="Editing a team's line-up" loading="lazy">
+      <figcaption>A team's line-up, lead pair first</figcaption>
+    </figure>
+  </div>
+  <div class="gallery">
+    <figure>
+      <img src="images/teams-list.png" alt="The Teams list" loading="lazy">
+      <figcaption>Your teams</figcaption>
+    </figure>
+    <figure>
+      <img src="images/team-detail-1.png" alt="A team's page with its totals and line-up" loading="lazy">
+      <figcaption>A team's totals and line-up</figcaption>
+    </figure>
+    <figure>
+      <img src="images/team-pick-dog.png" alt="Picking a dog for a spot on a team" loading="lazy">
+      <figcaption>Picking a dog for a spot</figcaption>
+    </figure>
+    <figure>
+      <img src="images/team-move-pair.png" alt="Move Up and Move Down after touching and holding a pair" loading="lazy">
+      <figcaption>Touch and hold a pair to move it</figcaption>
+    </figure>
+  </div>
+  <p>A team's page shows its distance, time and runs for the season and for all time, its line-up, and the runs it did this season.</p>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="trails">
+  <h2 class="chapter-title"><span class="num">14</span>Trails</h2>
+  <div class="split">
+    <div>
+      <p>Trails group your runs by where you ran them. Each trail has a name and a distance.</p>
+      <h3>Adding a trail</h3>
+      <p>Tap <strong>Trails</strong> on the home screen, then <strong>+</strong>. Enter the trail's name and distance, and tap <strong>Save</strong>. You can also add a trail while editing a run, with <span class="ui">New Trail…</span>.</p>
+      <h3>Putting runs on a trail</h3>
+      <p>Pick the trail when you edit a run or enter one by hand.</p>
+      <ul>
+        <li>A run <strong>entered by hand</strong> takes the trail's distance (you can still change it).</li>
+        <li>A <strong>recorded</strong> run keeps the distance its GPS measured, including any trimming, so you can see how each run on the trail really went.</li>
+      </ul>
+      <p>A trail's page shows its distance and the runs on it this season, with each run's distance, time, speed and team. Tap <strong>Edit</strong> to change the trail's name or distance. Deleting a trail (swipe left in the list, or <span class="ui">Delete Trail</span> at the bottom of Edit) leaves its runs without a trail.</p>
+    </div>
+    <figure>
+      <img src="images/trails-list.png" alt="The Trails list" loading="lazy">
+      <figcaption>Your trails</figcaption>
+    </figure>
+  </div>
+  <div class="gallery">
+    <figure>
+      <img src="images/trail-detail.png" alt="A trail's page with its runs" loading="lazy">
+      <figcaption>A trail and its runs</figcaption>
+    </figure>
+    <figure>
+      <img src="images/trail-new.png" alt="Adding a new trail" loading="lazy">
+      <figcaption>Adding a trail</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="seasons">
+  <h2 class="chapter-title"><span class="num">15</span>Seasons</h2>
+  <div class="split">
+    <div>
+      <p>Mushing goes by seasons, so Mushometer does too. Runs, Dogs, Teams and Trails show the <strong>current season</strong>, and their totals are for that season.</p>
+      <p>To look at an earlier season, tap the season menu at the top of any of those lists and pick one, or <span class="ui">All Seasons</span>. The choice applies everywhere, including the home screen and Mileage, until you close Mushometer.</p>
+      <p>Seasons start on <strong>September 1</strong> unless you change it in Settings › <span class="ui">Season Starts</span>. A season is named by the years it covers, such as 2026–27. If your season starts on January 1, it's just the year.</p>
+    </div>
+    <figure>
+      <img src="images/runs-season-menu.png" alt="The season menu" loading="lazy">
+      <figcaption>Choosing a season</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="race-calculator">
+  <h2 class="chapter-title"><span class="num">16</span>Race Calculator</h2>
+  <div class="split">
+    <div>
+      <p>Many races set a qualifying time from the times of the top finishers. The Race Calculator works it out.</p>
+      <ol class="steps">
+        <li>Tap <strong>Race Calculator</strong> on the home screen.</li>
+        <li>Under <span class="ui">Top Three Times</span>, tap each place and set the finisher's time in hours, minutes and seconds.</li>
+        <li>The <strong>Average</strong> of the three times appears, and the <strong>Qualifying Times</strong>: the average multiplied by 1.25, 1.29, 1.30, 1.33 and 1.39.</li>
+      </ol>
+      <p>Tap <strong>Clear</strong> (top right) to start again.</p>
+    </div>
+    <figure>
+      <img src="images/race-calculator.png" alt="The Race Calculator with three times, the average and qualifying times" loading="lazy">
+      <figcaption>Qualifying times</figcaption>
+    </figure>
+  </div>
+  <figure>
+    <img src="images/race-calculator-picker.png" alt="Setting a finisher's time" loading="lazy">
+    <figcaption>Setting a finisher's time</figcaption>
+  </figure>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="watch">
+  <h2 class="chapter-title"><span class="num">17</span>Apple Watch</h2>
+  <div class="split">
+    <div>
+      <p>Mushometer on Apple Watch records runs with the watch's own GPS, so you can leave your iPhone behind, or keep it safe and warm in a pocket.</p>
+      <ol class="steps">
+        <li>Open Mushometer on your watch and tap <strong>Start</strong>. The first time, allow location access.</li>
+        <li>The watch shows the time and distance as you go. Recording carries on with your wrist down.</li>
+        <li>To finish, tap <strong>Finish</strong>, then <span class="ui">Finish Run</span>. It asks first, so a bump from a sleeve or mitt can't end the run.</li>
+      </ol>
+      <p>The run is sent to <strong>Runs</strong> on your iPhone. If your iPhone isn't nearby, the watch keeps the run and sends it when it can. Until it arrives, the watch says it's sending the run to your iPhone; then it shows <span class="ui">Run sent to iPhone</span>.</p>
+      <p>Then add the team, trail and notes on your iPhone as usual.</p>
+    </div>
+    <div class="gallery" style="grid-template-columns:1fr;margin:0">
+      <figure class="watch">
+        <img src="images/watch-start.png" alt="Mushometer on Apple Watch, ready to start" loading="lazy">
+        <figcaption>Ready to start</figcaption>
+      </figure>
+      <figure class="watch">
+        <img src="images/watch-recording.png" alt="Mushometer on Apple Watch while recording" loading="lazy">
+        <figcaption>Recording</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="shortcuts">
+  <h2 class="chapter-title"><span class="num">18</span>Siri and Shortcuts</h2>
+  <p class="lead">Start, pause and finish runs without touching the screen: by voice, from Control Center, with the Action button, or in your own shortcuts.</p>
+
+  <h3>Ask Siri</h3>
+  <p>These work as soon as Mushometer is installed, with nothing to set up:</p>
+  <ul>
+    <li>"Start a run in Mushometer"</li>
+    <li>"Start a run with Race Team in Mushometer", or "Start a run on Goldstream Loop in Mushometer", using the name of one of your teams or trails</li>
+    <li>"Pause my run in Mushometer" and "Resume my run in Mushometer"</li>
+    <li>"Finish my run in Mushometer"</li>
+  </ul>
+  <p>Finishing asks first, just as the Finish button needs holding, so a run isn't ended by mistake. Pause, Resume and Finish work while Mushometer is in the background or the iPhone is locked.</p>
+  <p>The same actions appear when you search for them in Spotlight (swipe down on the Home Screen and type "Start Run" or "Mushometer"). Tap one to run it.</p>
+  <div class="gallery">
+    <figure>
+      <img src="images/shortcuts-spotlight.png" alt="Spotlight with Mushometer's Start Run as the top hit" loading="lazy">
+      <figcaption>Start Run in Spotlight: tap it to start</figcaption>
+    </figure>
+    <figure>
+      <img src="images/shortcuts-paused.png" alt="Run paused., shown over the recording screen" loading="lazy">
+      <figcaption>Pause Run answers when it's done</figcaption>
+    </figure>
+    <figure>
+      <img src="images/shortcuts-finish.png" alt="Finish and save this run?, with Keep Recording and Finish" loading="lazy">
+      <figcaption>Finish Run asks first</figcaption>
+    </figure>
+  </div>
+
+  <h3>Control Center, the Lock Screen and the Action button</h3>
+  <p>Add <span class="ui">Start Run</span> to Control Center or the Lock Screen: open Control Center, touch and hold an empty space, tap <span class="ui">Add a Control</span> and search for Mushometer. On an iPhone with an Action button, open Settings › <span class="ui">Action Button</span>, choose <span class="ui">Controls</span> and pick <span class="ui">Start Run</span>. One press opens Mushometer and starts recording, even from the Lock Screen. (This needs iOS 18 or later.)</p>
+  <h3>The Start Run shortcut and the Action button</h3>
+  <p>You can also put a ready-made Mushometer shortcut on the Action button. First add the shortcut: on your iPhone, with Mushometer 2 installed, open <a href="https://www.icloud.com/shortcuts/38607ec6c57640b09caff7b297553920">Get the Start Run shortcut</a> and tap <span class="ui">Add Shortcut</span>. It appears in the Shortcuts app as <span class="ui">Start Run</span>; tap it there to start recording.</p>
+  <ol class="steps">
+    <li>Open Settings › <span class="ui">Action Button</span>.</li>
+    <li>Swipe to <span class="ui">Shortcut</span>.</li>
+    <li>Tap the button under "Open an app or run your favourite shortcut" and choose <span class="ui">Start Run</span>.</li>
+  </ol>
+  <p>Now pressing and holding the Action button starts a run in Mushometer. You can edit the shortcut in the Shortcuts app, for example to pick your usual team and trail.</p>
+  <div class="gallery">
+    <figure>
+      <img src="images/shortcuts-start-run.png" alt="The Start Run shortcut in the Shortcuts app: Starts a run with the Mushometer" loading="lazy">
+      <figcaption>The Start Run shortcut in the Shortcuts app</figcaption>
+    </figure>
+    <figure>
+      <img src="images/action-button-shortcut.png" alt="Settings, Action Button, set to Shortcut with Start Run chosen" loading="lazy">
+      <figcaption>The Action button set to the Start Run shortcut</figcaption>
+    </figure>
+  </div>
+  <div class="tip"><strong>With mitts on</strong><p>The Action button is the easiest way to start a run when your hands are full or gloved: press and hold it, and Mushometer opens already recording. To pause or finish without taking your mitts off, ask Siri.</p></div>
+
+  <h3>Build your own shortcuts</h3>
+  <p>In the Shortcuts app, search for Mushometer to find its actions: <span class="ui">Start Run</span>, <span class="ui">Pause Run</span>, <span class="ui">Resume Run</span> and <span class="ui">Finish Run</span>. Start Run can pick the team, trail and equipment, which are set on the run when it's saved, so there's nothing to fill in afterwards.</p>
+  <div class="tip"><strong>Idea: start when you get to the trail</strong><p>In Shortcuts, tap <span class="ui">Automation</span> › <span class="ui">+</span> › <span class="ui">Arrive</span>, choose your dog yard or trailhead, then add Mushometer's Start Run with your usual team and trail. Your iPhone offers to start the run when you arrive.</p></div>
+</section>
+
+<section class="chapter" id="ipad">
+  <h2 class="chapter-title"><span class="num">19</span>iPad</h2>
+  <p>On iPad, Mushometer is for looking back at your runs and managing your kennel on a bigger screen. iPad doesn't record runs, so on the home screen <strong>+</strong> offers <span class="ui">Enter Run by Hand</span> and <span class="ui">Import GPX</span> instead.</p>
+  <p>With <a href="#icloud">iCloud Sync</a> on, runs you record on your iPhone appear on your iPad, along with your dogs, teams and trails.</p>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="settings">
+  <h2 class="chapter-title"><span class="num">20</span>Settings</h2>
+  <p>Tap the gear on the home screen to open Settings.</p>
+  <div class="gallery">
+    <figure>
+      <img src="images/settings-1.png" alt="Settings: units, season start and accent colour" loading="lazy">
+      <figcaption>Units, season start and accent colour</figcaption>
+    </figure>
+    <figure>
+      <img src="images/settings-2.png" alt="Settings: recording, GPS and iCloud" loading="lazy">
+      <figcaption>Recording, GPS and iCloud</figcaption>
+    </figure>
+    <figure>
+      <img src="images/settings-3.png" alt="Settings: run files and backup" loading="lazy">
+      <figcaption>Run files and backup</figcaption>
+    </figure>
+  </div>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Setting</th><th>What it does</th></tr>
+    <tr><td>Distance</td><td>Kilometres or miles. Speeds, pace and elevation follow (km/h and metres, or mph and feet). With iCloud Sync on, your other devices use the same unit.</td></tr>
+    <tr><td>Season Starts</td><td>The month and day each season begins. See <a href="#seasons">Seasons</a>.</td></tr>
+    <tr><td>Accent Colour</td><td>The colour of buttons and highlights throughout the app.</td></tr>
+    <tr><td>Start Recording Automatically</td><td>Recording starts as soon as you tap + on the home screen, without pressing Start.</td></tr>
+    <tr><td>GPS Accuracy</td><td><strong>Best</strong> gives the most precise track and uses the most battery. <strong>10 m</strong> is good for most trails and saves some battery. <strong>100 m</strong> gives a rough track and the longest battery life.</td></tr>
+    <tr><td>Keep Screen On While Recording</td><td>Stops the screen from turning off while you record. Turn it off to save battery.</td></tr>
+    <tr><td>iCloud Sync</td><td>Keeps your runs, dogs, teams and trails the same on all your devices. See <a href="#icloud">iCloud Sync</a>.</td></tr>
+    <tr><td>Show in Files</td><td>Opens the Mushometer 2 folder in the Files app, where every run is kept as a GPX file.</td></tr>
+    <tr><td>Back Up Now / Restore from Backup</td><td>See <a href="#backup">Backup and Restore</a>.</td></tr>
+    <tr><td>Open Settings App</td><td>Opens Mushometer 2's page in the iOS Settings app, where you can change location access, Live Activities, Siri and the app's language.</td></tr>
+  </table>
+  </div>
+  <p>On iPad, the recording and GPS settings aren't shown.</p>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="icloud">
+  <h2 class="chapter-title"><span class="num">21</span>iCloud Sync</h2>
+  <p>With iCloud Sync on (it's on unless you turn it off), your runs, dogs, teams, trails and the distance unit are kept in your iCloud account and appear on every iPhone and iPad signed in to it. A run recorded on your iPhone shows up on your iPad a few moments later.</p>
+  <ul>
+    <li>Your data is private to your iCloud account.</li>
+    <li>Settings shows the sync status under the switch: when it last synced, or what's wrong (signed out of iCloud, iCloud full, no connection).</li>
+    <li>Changes made without a connection are sent when you're back online.</li>
+    <li>Turning sync on or off takes effect the next time Mushometer starts. To do it now, swipe Mushometer away in the app switcher, then open it again.</li>
+    <li>Turning sync off keeps everything on this device. What's already in iCloud and on your other devices is left as it is.</li>
+  </ul>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="backup">
+  <h2 class="chapter-title"><span class="num">22</span>Backup and Restore</h2>
+  <p>A backup saves all your runs (with their original recordings), dogs (with photos), teams, trails and settings in one file. It's your safety net if you lose your phone or turn iCloud off, and an easy way to move to a new device without iCloud.</p>
+  <h3>Making a backup</h3>
+  <ol class="steps">
+    <li>Open Settings and tap <strong>Back Up Now</strong>.</li>
+    <li>Choose where to save it: iCloud Drive, another cloud service such as Google Drive or Dropbox, or a USB drive.</li>
+  </ol>
+  <p>The file is named with the date and time, such as <code>Mushometer Backup 2026-12-04 09.30.mushbackup</code>.</p>
+  <div class="note"><strong>Keep backups outside the Mushometer 2 folder</strong><p>The Mushometer 2 folder in Files is deleted along with the app. Save backups in iCloud Drive, another cloud service, or on a computer.</p></div>
+  <h3>Restoring a backup</h3>
+  <p>In Settings, tap <strong>Restore from Backup</strong> and choose the file. Or just tap a backup file in the Files app. Mushometer tells you what's in the backup and asks before restoring, then says what it added.</p>
+  <p>Restoring <strong>adds</strong> the runs, dogs, teams and trails that aren't in Mushometer already and applies the backup's settings. Nothing is replaced or deleted, so it's safe to restore a backup even if you've recorded runs since.</p>
+  <div class="tip"><strong>With iCloud Sync on</strong><p>Restore on one device only. The restored runs and dogs then sync to your other devices.</p></div>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="gps">
+  <h2 class="chapter-title"><span class="num">23</span>About GPS and Speed</h2>
+  <h3>Getting a good track</h3>
+  <ul>
+    <li>Wait for the GPS badge on the map to show a small number, such as ±5 m, before you start. The first fix after the phone has been off or indoors can take a little longer.</li>
+    <li>Keep the phone where it can see the sky: a top pocket or the sled bag is better than under layers next to your body.</li>
+    <li>Cold drains batteries fast. Keep the phone warm, and use <span class="ui">GPS Accuracy</span> 10 m and turn off <span class="ui">Keep Screen On</span> on long runs.</li>
+    <li>Dense forest, canyons and tall buildings make the track wander. Mushometer ignores poor GPS fixes, and only adds a point once you've moved further than the GPS's margin of error, so standing still doesn't add distance.</li>
+  </ul>
+  <h3>How speed is measured</h3>
+  <p>Your iPhone's GPS measures speed directly from the satellite signals, which is more accurate than working it out from the distance between points. Mushometer saves that measured speed with every point it records. Top speed and the speed chart use it, smoothed over 3 seconds so a single odd reading doesn't count.</p>
+  <p>For runs imported from other apps and runs recorded with older versions, speed is worked out from the distance between points over at least 5 seconds. This tends to read a little low, especially on twisty trails, because straight lines between points cut the corners.</p>
+  <h3>Moving and rest</h3>
+  <p>Any time spent slower than 0.5 m/s (about 1.8 km/h or 1.1 mph) counts as rest, and the rest is left out of moving time. Time, average speed and pace include the stops; compare moving time with time to see how long the team spent stopped.</p>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="faq">
+  <h2 class="chapter-title"><span class="num">24</span>Questions and Answers</h2>
+  <dl class="faq">
+    <dt>Can you recover the data I have stored in Mushometer?</dt>
+    <dd>No. The data in Mushometer is stored on your devices and in your iCloud account. I don't have access to your personal data. Make a backup file from time to time: in Mushometer's Settings, tap <span class="ui">Back Up Now</span>. See <a href="#backup">Backup and Restore</a>.</dd>
+
+    <dt>Do you share or track my location when I'm using Mushometer?</dt>
+    <dd>No. Nothing Mushometer records is sent to any server, except through iCloud Sync if you have it turned on. See <a href="#icloud">iCloud Sync</a>.</dd>
+
+    <dt>Can I bring my data from Mushometer Classic, the original app, into Mushometer 2?</dt>
+    <dd>Yes. Export everything from Mushometer Classic, then import the file in Mushometer 2: all your runs, dogs, teams and trails come across in one go. See <a href="#classic">Moving from Mushometer Classic</a>.</dd>
+
+    <dt>The + button on the home screen is greyed out.</dt>
+    <dd>Mushometer doesn't have access to your location. Tap the <span class="ui">Location Access Off</span> row at the top of the home screen to see how to turn it on: in the Settings app, go to Privacy &amp; Security › Location Services › Mushometer 2 and choose <span class="ui">While Using the App</span>.</dd>
+
+    <dt>My dog's mileage isn't going up.</dt>
+    <dd>A run only counts for a dog if a team with that dog is assigned to the run. Open the run and tap <span class="ui">Assign a Team</span>. Check the season menu too: the totals are for the season shown.</dd>
+
+    <dt>I changed my team's line-up. Do old runs change?</dt>
+    <dd>No. Each run keeps the dogs that were on the team when you assigned it, so a dog's mileage only includes runs it actually did.</dd>
+
+    <dt>Can I start a run without opening the app?</dt>
+    <dd>Yes: say "Start a run in Mushometer", or use the Start Run button in Control Center, on the Lock Screen or on the Action button, the Start Run widget, or touch and hold the app icon. See <a href="#shortcuts">Siri and Shortcuts</a>.</dd>
+
+    <dt>Siri says Mushometer isn't recording a run.</dt>
+    <dd>Pause, Resume and Finish only work while a run is being recorded. If Mushometer was closed during a run, the run was saved up to that point and is in Runs (see <a href="#recording">Recording a Run</a>), so start a new one.</dd>
+
+    <dt>I forgot to stop recording until I was home.</dt>
+    <dd>Open the run, tap Edit, and trim the end of the track. See <a href="#editing">Trimming the track</a>.</dd>
+
+    <dt>I started recording late.</dt>
+    <dd>Open the run, tap Edit, and set an earlier start under <span class="ui">Times</span>. The extra time counts as rest, since there's no track for it.</dd>
+
+    <dt>My top speed seems lower than my speedometer.</dt>
+    <dd>Car and ATV speedometers usually read a few percent high. Runs from older versions and imported files also work out speed from the track, which reads a little low. See <a href="#gps">About GPS and Speed</a>.</dd>
+
+    <dt>A run didn't come across from my Apple Watch.</dt>
+    <dd>Open Mushometer on both. Runs are sent when the watch and iPhone are connected. The watch keeps each run until the iPhone has it, and says it's sending while it waits.</dd>
+
+    <dt>My runs aren't showing on my iPad.</dt>
+    <dd>Check that both devices are signed in to the same iCloud account and that iCloud Sync is on in Mushometer's Settings on both. The status under the switch says when it last synced or what's wrong.</dd>
+
+    <dt>Can I get my runs into Strava or Garmin Connect?</dt>
+    <dd>Yes. Open the run, tap ••• › <span class="ui">Export GPX</span>, and choose the app, or save the file and upload it on their website.</dd>
+
+    <dt>How do I move to a new iPhone?</dt>
+    <dd>With iCloud Sync on, just install Mushometer on the new iPhone and sign in to the same iCloud account. Without iCloud, make a backup on the old iPhone, then restore it on the new one.</dd>
+  </dl>
+</section>
+
+<!-- ============================================================ -->
+<section class="chapter" id="support">
+  <h2 class="chapter-title"><span class="num">25</span>Support</h2>
+  <div class="split">
+    <div>
+      <p>Comments, questions, or a problem? Get in touch:</p>
+      <ul>
+        <li>Email <a href="mailto:eric.schweichler@gmail.com?subject=Mushometer">eric.schweichler@gmail.com</a></li>
+        <li><a href="http://mushometer.com">www.mushometer.com</a></li>
+        <li><a href="https://www.facebook.com/pages/Mushometer/202603343172139">Mushometer on Facebook</a></li>
+      </ul>
+      <p>If you enjoy Mushometer, please <a href="https://apps.apple.com/app/id369881803?action=write-review">rate it on the App Store</a>.</p>
+      <p>About in the app has these links too, and your Mushometer version.</p>
+    </div>
+    <figure>
+      <img src="images/about.png" alt="The About screen" loading="lazy">
+      <figcaption>About</figcaption>
+    </figure>
+  </div>
+</section>
+
+<footer class="page">
+  Mushometer &copy; 2010&ndash;2026 Eric J. Schweichler<br>
+  Field testing by TrailRoc Siberian Huskies. Screenshots show a sample kennel.<br>
+  <a href="https://mushometer.com/privacy.html">Privacy Policy</a>
+</footer>
+
+</main>
+
+<script>
+  // Phone: the Contents button opens and closes the list; picking a chapter closes it.
+  const toc = document.getElementById("toc");
+  const button = document.getElementById("menuButton");
+  button.addEventListener("click", () => {
+    const open = toc.classList.toggle("open");
+    button.setAttribute("aria-expanded", open);
+  });
+  toc.querySelectorAll(".contents a").forEach(link => link.addEventListener("click", () => {
+    toc.classList.remove("open");
+    button.setAttribute("aria-expanded", "false");
+  }));
+
+  // Highlight the chapter being read.
+  const links = new Map([...toc.querySelectorAll(".contents a")].map(a => [a.getAttribute("href").slice(1), a]));
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      links.forEach(a => a.classList.remove("current"));
+      links.get(entry.target.id)?.classList.add("current");
+    }
+  }, { rootMargin: "-20% 0px -70% 0px" });
+  document.querySelectorAll("section.chapter").forEach(section => observer.observe(section));
+</script>
+</body>
+</html>
